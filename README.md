@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Enock Koech — Professional IT Portfolio
 
 A responsive personal portfolio built with semantic HTML, CSS and vanilla JavaScript. The midnight-tech design includes project examples, public GitHub repository loading, a theme switch, accessible navigation, and a validated contact form that prepares an email draft.
@@ -81,3 +82,6 @@ With the page open in Live Server, check:
 - `assets/icons/favicon.svg` — portfolio favicon.
 - `assets/images/` — add an optimized profile photo or project images here.
 - `assets/documents/resume.pdf` — add your own current CV here before enabling its download or preview in production.
+=======
+# my-portfolio
+>>>>>>> c2212309cb2eb5c2a7121b75355cc7dc92b18ae8
